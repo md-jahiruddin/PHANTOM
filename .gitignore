@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+*.db
+*.sqlite
+*.sqlite3
+.pytest_cache/
+reports/*.md
+reports/*.json
+reports/*.pdf
+!reports/.gitkeep
